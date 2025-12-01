@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "perfdog": {
+      "command": "python",
+      "args": [
+        "perfdog_mcp_server.py"
+      ]
+    },
+    "tableau-converter": {
+      "command": "python",
+      "args": [
+        "tableau_converter_MCP.py"
+      ]
+    }
+  }
+}
