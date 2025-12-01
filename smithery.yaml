@@ -1,0 +1,30 @@
+name: perfdog-tableau-mcp
+version: 1.0.0
+description: Download PerfDog mobile game performance data and convert to Tableau CSV format
+author: KRAFTON Compatibility QA Team
+repository: https://github.com/kimjeonghyun225-cpu/perfdog_login_MCP
+
+servers:
+  perfdog:
+    command: python
+    args:
+      - perfdog_mcp_server.py
+    description: PerfDog data downloader - Login and download performance test data
+    
+  tableau-converter:
+    command: python
+    args:
+      - tableau_converter_MCP.py
+    description: Convert PerfDog Excel files to Tableau CSV format
+
+install:
+  pip:
+    - git+https://github.com/kimjeonghyun225-cpu/perfdog_login_MCP.git
+
+tags:
+  - perfdog
+  - tableau
+  - mobile-gaming
+  - performance
+  - qa-testing
+  - krafton
