@@ -25,15 +25,15 @@
 ### Quick Install
 
 ```bash
-pip install git+https://github.com/kimjeonghyun225-cpu/perfdog_login_MCP.git
+pip install git+https://github.com/kimjeonghyun225-cpu/perfdog_MCP.git
 ```
 
 ### Manual Setup
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/kimjeonghyun225-cpu/perfdog_login_MCP.git
-   cd perfdog_login_MCP
+   git clone https://github.com/kimjeonghyun225-cpu/perfdog_MCP.git
+   cd perfdog_MCP
    ```
 
 2. **Install dependencies**
@@ -53,11 +53,11 @@ pip install git+https://github.com/kimjeonghyun225-cpu/perfdog_login_MCP.git
      "mcpServers": {
        "perfdog": {
          "command": "python",
-         "args": ["C:/path/to/perfdog_login_MCP/perfdog_mcp_server.py"]
+         "args": ["C:/path/to/perfdog_MCP/perfdog_mcp_server.py"]
        },
        "tableau-converter": {
          "command": "python",
-         "args": ["C:/path/to/perfdog_login_MCP/tableau_converter_MCP.py"]
+         "args": ["C:/path/to/perfdog_MCP/tableau_converter_MCP.py"]
        }
      }
    }
@@ -113,7 +113,7 @@ Per-second measurements including:
 ### Project Structure
 
 ```
-perfdog_login_MCP/
+perfdog_MCP/
 ├── perfdog_mcp_server.py          # PerfDog downloader MCP server
 ├── tableau_converter_MCP.py       # Tableau converter MCP server
 ├── requirements.txt               # Python dependencies
@@ -162,7 +162,7 @@ Session files and logs are stored in:
 
 ## 📞 Support
 
-- **GitHub Issues:** https://github.com/kimjeonghyun225-cpu/perfdog_login_MCP/issues
+- **GitHub Issues:** https://github.com/kimjeonghyun225-cpu/perfdog_MCP/issues
 - **Internal:** KRAFTON Compatibility QA Team
 
 ## 📝 License
