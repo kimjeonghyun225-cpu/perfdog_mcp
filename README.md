@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/kimjeonghyun225-cpu-perfdog-mcp-badge.png)](https://mseep.ai/app/kimjeonghyun225-cpu-perfdog-mcp)
+
 # PerfDog to Tableau MCP Servers
 
 🎮 Automate PerfDog mobile game performance data download and conversion to Tableau-ready CSV format.
